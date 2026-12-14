@@ -91,8 +91,9 @@ Attacker can uncover sensitive data by sniffing traffic to the VNC server.
 
 ## 📸 **Screenshots**
 
-**OpenVAS Dashboard**
-(screenshots/01_dashboards.png)
+**OpenVAS Dashboard**\
+### Scan Summary Dashboard
+![OpenVAS Scan Summary Dashboard](screenshots/01_dashboards.png)
 
 **Scan Results Overview**
 (screenshots/02_results.png)
