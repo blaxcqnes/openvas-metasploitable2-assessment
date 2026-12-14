@@ -11,19 +11,19 @@ The objective is to identify security vulnerabilities such as outdated applicati
 
 ## 📁 **Repository Structure**
 
-openvas-metasploitable2-assessment/
-├── reports/
-│   └── OpenVAS_Full_Report.pdf
-├── screenshots/
-│   ├── 01_dashboards.png
-│   ├── 02_results.png
-│   ├── 03_targets.png
-│   ├── 04_vulnerability_01.png         # TWiki Command Execution Vulnerabilities
-│   ├── 05_vulnerability_02.png         # The rexec service is running
-│   ├── 06_vulnerability_03.png         # DistCC Remote Code Execution
-│   ├── 07_vulnerability_04.png         # PostgreSQL Default / Weak Credentials
-│   ├── 08_vulnerability_05.png         # VNC Server Unencrypted / Weak Auth
-│   └── 09_cve_01.png                   # Detailed view of critical findings
+openvas-metasploitable2-assessment/     
+├── reports/        
+│   └── OpenVAS_Full_Report.pdf     
+├── screenshots/        
+│   ├── 01_dashboards.png       
+│   ├── 02_results.png      
+│   ├── 03_targets.png      
+│   ├── 04_vulnerability_01.png         # TWiki Command Execution Vulnerabilities       
+│   ├── 05_vulnerability_02.png         # The rexec service is running      
+│   ├── 06_vulnerability_03.png         # DistCC Remote Code Execution      
+│   ├── 07_vulnerability_04.png         # PostgreSQL Default / Weak Credentials     
+│   ├── 08_vulnerability_05.png         # VNC Server Unencrypted / Weak Auth        
+│   └── 09_cve_01.png                   # Detailed view of critical findings        
 └── README.md
 
 
@@ -91,25 +91,24 @@ Attacker can uncover sensitive data by sniffing traffic to the VNC server.
 
 ## 📸 **Screenshots**
 
-**OpenVAS Dashboard**\
-### Scan Summary Dashboard
-![OpenVAS Scan Summary Dashboard](screenshots/01_dashboards.png)
+### OpenVAS Dashboard
+![OpenVAS Dashboard](screenshots/01_dashboards.png)
 
-**Scan Results Overview**
-(screenshots/02_results.png)
+### Scan Results Overview
+![Scan Results Overview](screenshots/02_results.png)
 
-**Target Configuration**
-(screenshots/03_targets.png)
+### Target Configuration
+![Target Configuration](screenshots/03_targets.png)
 
-**Vulnerability Summary**
-(screenshots/04_vulnerability_01.png)
-(screenshots/05_vulnerability_02.png)
-(screenshots/06_vulnerability_03.png)
-(screenshots/07_vulnerability_04.png)
-(screenshots/08_vulnerability_05.png)
+### Vulnerability Summary
+![Vulnerability Summary](screenshots/04_vulnerability_01.png)
+![Vulnerability Summary](screenshots/05_vulnerability_02.png)
+![Vulnerability Summary](screenshots/06_vulnerability_03.png)
+![Vulnerability Summary](screenshots/07_vulnerability_04.png)
+![Vulnerability Summary](screenshots/08_vulnerability_05.png)
 
-**CVE Details**
-(screenshots/09_cve_01.png)
+### CVE Details
+![CVE Details](screenshots/09_cve_01.png)
 
 
 ## 🧠 **Skills Demonstrated**
