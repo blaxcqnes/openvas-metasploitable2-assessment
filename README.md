@@ -4,9 +4,9 @@
 
 ## 📌 **Project Overview**
 
-This project documents an end-to-end vulnerability assessment conducted on a Metasploitable 2 (Vulnerable Target) virtual machine using OpenVAS (Greenbone Vulnerability Management) from a Kali Linux host. The objective is to identify critical security flaws, analyze Common Vulnerabilities and Exposures (CVEs) using CVSS v3 scoring, and outline actionable remediation strategies.
+• This project documents an end-to-end vulnerability assessment conducted on a Metasploitable 2 (Vulnerable Target) virtual machine using OpenVAS (Greenbone Vulnerability Management) from a Kali Linux host. The objective is to identify critical security flaws, analyze Common Vulnerabilities and Exposures (CVEs) using CVSS v3 scoring, and outline actionable remediation strategies.
 
-The objective is to identify security vulnerabilities such as outdated applications, misconfigurations, and known CVEs. Analyze their impacts, and provide practical strategies to fix them.
+• The objective is to identify security vulnerabilities such as outdated applications, misconfigurations, and known CVEs. Analyze their impacts, and provide practical strategies to fix them.
 
 
 ## 📁 Repository Structure
@@ -33,8 +33,8 @@ openvas-metasploitable2-assessment/
 
 1) Environment Setup: Configured Kali Linux and Metasploitable 2 on an isolated virtual network.        
 2) Feed Synchronization: Up-to date Greenbone NVT, SCAP, and CERT vulnerability feeds.      
-3) Target & Task Creation: Added the Metasploitable 2 IP address under Configuration > Targets and launched a Full and Fast scan under Scans > Tasks.       
-4) Analysis & Reporting: Prioritized findings by CVSS severity, validated key vulnerabilities, and exported the report as a PDF.        
+3) Target & Task Creation: Added the Metasploitable 2 IP address and launched a Full and Fast scan.       
+4) Analysis & Reporting: Prioritized findings by CVSS severity, vulnerabilities, and exported the report as a PDF.        
 
 
 ## ⚙️ **Lab Environment & Architecture**
@@ -79,10 +79,10 @@ The identified vulnerabilities can allow:
 
 ## 🪄 **Remediation Recommendations**
 
-1) Upgrade TWiki or remove the legacy web application if unused, and remove the web directory and disable its Apache configuration.     
+1) Upgrade TWiki or remove the legacy web application and the web directory if unused, and disable its Apache configuration.     
 2) Disable rexec immediately and rely exclusively on SSH and block port 512/tcp at the host firewall.       
 3) Disable the distcc daemon, or bind it strictly to trusted subnet IPs.        
-4) Change the postgres database superuser password to a strong passphrase and restrict remote connections in postgresql.conf so it only listens locally.        
+4) Change the postgres database superuser password to a strong passphrase and restrict remote connections.        
 5) Set a strong VNC password, bind VNC to localhost, and tunnel sessions over SSH.      
 
 
@@ -111,11 +111,11 @@ The identified vulnerabilities can allow:
 
 ## 🧠 **Skills Demonstrated**
 
-Vulnerability Assessment        
-CVE Analysis        
-Risk Classification (CVSS)      
-Network Security        
-Security Documentation      
+• Vulnerability Assessment        
+• CVE Analysis        
+• Risk Classification (CVSS)      
+• Network Security        
+• Security Documentation      
 
 
 ## 💼 **Resume Description**
@@ -129,4 +129,4 @@ Security Documentation
 
 ## 📌 **Conclusion**
 
-This project demonstrates how vulnerability scanning tools like OpenVAS can identify critical security risks. The findings emphasize the importance of patch management, secure configurations, continuous and automated monitoring.
+• This project demonstrates how vulnerability scanning tools like OpenVAS can identify critical security risks. The findings emphasize the importance of patch management, secure configurations, continuous and automated monitoring.
