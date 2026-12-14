@@ -9,22 +9,24 @@ This project documents an end-to-end vulnerability assessment conducted on a Met
 The objective is to identify security vulnerabilities such as outdated applications, misconfigurations, and known CVEs. Analyze their impacts, and provide practical strategies to fix them.
 
 
-## 📁 **Repository Structure**
+## 📁 Repository Structure
 
-openvas-metasploitable2-assessment/     
-├── reports/        
-│   └── OpenVAS_Full_Report.pdf     
-├── screenshots/        
-│   ├── 01_dashboards.png       
-│   ├── 02_results.png      
-│   ├── 03_targets.png      
-│   ├── 04_vulnerability_01.png         # TWiki Command Execution Vulnerabilities       
-│   ├── 05_vulnerability_02.png         # The rexec service is running      
-│   ├── 06_vulnerability_03.png         # DistCC Remote Code Execution      
-│   ├── 07_vulnerability_04.png         # PostgreSQL Default / Weak Credentials     
-│   ├── 08_vulnerability_05.png         # VNC Server Unencrypted / Weak Auth        
-│   └── 09_cve_01.png                   # Detailed view of critical findings        
+```text
+openvas-metasploitable2-assessment/
+├── reports/
+│   └── OpenVAS_Full_Report.pdf
+├── screenshots/
+│   ├── 01_dashboards.png
+│   ├── 02_results.png
+│   ├── 03_targets.png
+│   ├── 04_vulnerability_01.png   # TWiki Command Execution Vulnerabilities
+│   ├── 05_vulnerability_02.png   # The rexec service is running
+│   ├── 06_vulnerability_03.png   # DistCC Remote Code Execution
+│   ├── 07_vulnerability_04.png   # PostgreSQL Default / Weak Credentials
+│   ├── 08_vulnerability_05.png   # VNC Server Unencrypted / Weak Auth
+│   └── 09_cve_01.png             # Detailed view of critical findings
 └── README.md
+```
 
 
 ## 🛠️ **Assessments**
