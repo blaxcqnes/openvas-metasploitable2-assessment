@@ -4,9 +4,9 @@
 
 ## 📌 **Project Overview**
 
-• This project documents an end-to-end vulnerability assessment conducted on a Metasploitable 2 (Vulnerable Target) virtual machine using OpenVAS (Greenbone Vulnerability Management) from a Kali Linux host. The objective is to identify critical security flaws, analyze Common Vulnerabilities and Exposures (CVEs) using CVSS v3 scoring, and outline actionable remediation strategies.
+This project documents an end-to-end vulnerability assessment conducted on a Metasploitable 2 (Vulnerable Target) virtual machine using OpenVAS (Greenbone Vulnerability Management) from a Kali Linux host. The objective is to identify critical security flaws, analyze Common Vulnerabilities and Exposures (CVEs) using CVSS v3 scoring, and outline actionable remediation strategies.
 
-• The objective is to identify security vulnerabilities such as outdated applications, misconfigurations, and known CVEs. Analyze their impacts, and provide practical strategies to fix them.
+The objective is to identify security vulnerabilities such as outdated applications, misconfigurations, and known CVEs. Analyze their impacts, and provide practical strategies to fix them.
 
 
 ## 📁 Repository Structure
@@ -129,4 +129,4 @@ The identified vulnerabilities can allow:
 
 ## 📌 **Conclusion**
 
-• This project demonstrates how vulnerability scanning tools like OpenVAS can identify critical security risks. The findings emphasize the importance of patch management, secure configurations, continuous and automated monitoring.
+This project demonstrates how vulnerability scanning tools like OpenVAS can identify critical security risks. The findings emphasize the importance of patch management, secure configurations, continuous and automated monitoring.
