@@ -47,7 +47,7 @@ openvas-metasploitable2-assessment/
 
 ## 📊 **Key Findings & Remediation Summary**
 
-Vulnerability Name	CVE ID	Port / Service	CVSS Score	Severity	Recommended Remediation
+Vulnerability Name  |	CVE ID  |	Port / Service  |	CVSS Score  |	Severity    |	Recommended Remediation |
 TWiki < 4.2.4 Multiple XSS / Command Execution Vulnerabilities
 	CVE-2008-5305	80/tcp (HTTP)	10.0	Critical	Update to version 4.2.4 or later.
 The rexec service is running
