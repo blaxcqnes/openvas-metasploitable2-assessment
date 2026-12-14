@@ -77,7 +77,7 @@ The identified vulnerabilities can allow:
 • Attacker can uncover sensitive data by sniffing traffic to the VNC server.        
 
 
-## 🧯 **Remediation Recommendations**
+## 🪄 **Remediation Recommendations**
 
 1) Upgrade TWiki or remove the legacy web application if unused, and remove the web directory and disable its Apache configuration.     
 2) Disable rexec immediately and rely exclusively on SSH and block port 512/tcp at the host firewall.       
