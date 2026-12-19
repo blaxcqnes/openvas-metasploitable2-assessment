@@ -1,6 +1,6 @@
-# **OpenVAS Vulnerability Assessment: Metasploitable 2**
+# OpenVAS Vulnerability Assessment: Metasploitable 2
 
-## **Project Overview**
+## Project Overview
 
 This project documents an end-to-end vulnerability assessment conducted on a Metasploitable 2 (Vulnerable Target) virtual machine using OpenVAS (Greenbone Vulnerability Management) from a Kali Linux host. The objective is to identify critical security flaws, analyze Common Vulnerabilities and Exposures (CVEs) using CVSS v3 scoring, and outline actionable remediation strategies.
 
@@ -10,8 +10,10 @@ The objective is to identify security vulnerabilities such as outdated applicati
 
 ```text
 openvas-metasploitable2-assessment/
+│
 ├── reports/
 │   └── OpenVAS_Full_Report.pdf
+│
 ├── screenshots/
 │   ├── 01_dashboards.png
 │   ├── 02_results.png
@@ -22,24 +24,25 @@ openvas-metasploitable2-assessment/
 │   ├── 07_vulnerability_04.png   # PostgreSQL Default / Weak Credentials
 │   ├── 08_vulnerability_05.png   # VNC Server Unencrypted / Weak Auth
 │   └── 09_cve_01.png             # Detailed view of critical findings
+│
 └── README.md
 ```
 
-## **Assessments**
+## Assessments
 
 1) Environment Setup: Configured Kali Linux and Metasploitable 2 on an isolated virtual network.        
 2) Feed Synchronization: Up-to date Greenbone NVT, SCAP, and CERT vulnerability feeds.      
 3) Target & Task Creation: Added the Metasploitable 2 IP address and launched a Full and Fast scan.       
 4) Analysis & Reporting: Prioritized findings by CVSS severity, vulnerabilities, and exported the report as a PDF.        
 
-## **Lab Environment & Architecture**
+## Lab Environment & Architecture
 
 - Attacker Machine: Kali Linux      
 - Vulnerable Target: Metasploitable2        
 - Network Setup: Configured on the same virtual network (Bridged Adapter)       
 - Scanner: OpenVAS used for vulnerability scanning      
 
-## **Key Findings & Remediation Summary**
+## Key Findings & Remediation Summary
 | Vulnerability Name | CVE ID | Port / Service | CVSS Score | Severity | Recommended Remediation |
 |---|---|---|---:|---|---|
 | TWiki < 4.2.4 Multiple XSS / Command Execution Vulnerabilities | CVE-2008-5305 | 80/tcp (HTTP) | 10.0 | Critical | Update to version 4.2.4 or later. |
@@ -48,7 +51,7 @@ openvas-metasploitable2-assessment/
 | PostgreSQL Default / Weak Credentials | CVE-2007-3280 | 5432/tcp (PostgreSQL) | 9.0 | High | Enforce strong, unique passwords and restrict remote database logins. |
 | VNC Server Unencrypted / Weak Auth | CVE-2006-2369 | 5900/tcp (VNC) | 7.5 | High | Tunnel VNC traffic over SSH and enforce strong authentication. |
 
-## **Findings Summary**
+## Findings Summary
 | Category | Details | Severity |
 |---|---|---|
 | Total Vulnerabilities | 160+ identified | Mixed |
@@ -56,7 +59,7 @@ openvas-metasploitable2-assessment/
 | High Issues | RCE & File Disclosure | High |
 | Medium Issues | Weak encryption, outdated services | Medium |
 
-## **Impact**
+## Impact
 
 The identified vulnerabilities can allow:
 
@@ -66,7 +69,7 @@ The identified vulnerabilities can allow:
 - Easy server access using weak credentials.        
 - Attacker can uncover sensitive data by sniffing traffic to the VNC server.        
 
-## **Remediation Recommendations**
+## Remediation Recommendations
 
 1) Upgrade TWiki or remove the legacy web application and the web directory if unused, and disable its Apache configuration.     
 2) Disable rexec immediately and rely exclusively on SSH and block port 512/tcp at the host firewall.       
@@ -74,7 +77,7 @@ The identified vulnerabilities can allow:
 4) Change the postgres database superuser password to a strong passphrase and restrict remote connections.        
 5) Set a strong VNC password, bind VNC to localhost, and tunnel sessions over SSH.      
 
-## **Screenshots**
+## Screenshots
 
 ### OpenVAS Dashboard
 ![OpenVAS Dashboard](screenshots/01_dashboards.png)
@@ -95,7 +98,7 @@ The identified vulnerabilities can allow:
 ### CVE Details
 ![CVE Details](screenshots/09_cve_01.png)
 
-## **Skills Demonstrated**
+## Skills Demonstrated
 
 - Vulnerability Assessment        
 - CVE Analysis        
@@ -103,7 +106,7 @@ The identified vulnerabilities can allow:
 - Network Security        
 - Security Documentation      
 
-## **Resume Description**
+## Resume Description
 
 **Vulnerability Assessment Project**
 
@@ -111,6 +114,6 @@ The identified vulnerabilities can allow:
 - Identified critical, high and medium-risk vulnerabilities.       
 - Analyzed affected services and documented remediation strategies.      
 
-## **Conclusion**
+## Conclusion
 
 This project displays how vulnerability scanning tools like OpenVAS can identify critical security risks. The findings emphasize the importance of patch management, secure configurations, continuous and automated monitoring. 
