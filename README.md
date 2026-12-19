@@ -113,4 +113,4 @@ The identified vulnerabilities can allow:
 
 ## **Conclusion**
 
-This project displays how vulnerability scanning tools like OpenVAS can identify critical security risks. The findings emphasize the importance of patch management, secure configurations, continuous and automated monitoring.
+This project displays how vulnerability scanning tools like OpenVAS can identify critical security risks. The findings emphasize the importance of patch management, secure configurations, continuous and automated monitoring. 
